@@ -49,8 +49,8 @@ export const images = {
   },
   collections: {
     combos: {
-      src: '/images/products/madhurex-churna-product-benefits-collage.jpg',
-      alt: 'Madhurex Combo Pack',
+      src: '/images/products/madhurex-combo-pack.jpg',
+      alt: 'Madhurex Combo Pack — capsules, powder and Livirex DS',
     },
     'digestive-health-detox': {
       src: '/images/products/livirex-ds-syrup-bottle-and-box-front.jpg',

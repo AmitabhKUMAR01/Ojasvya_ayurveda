@@ -223,6 +223,10 @@ export const products: Product[] = [
     compareAtPrice: 2114,
     images: [
       {
+        src: `${P}/madhurex-combo-pack.jpg`,
+        alt: 'Madhurex Combo Pack — Madhurex Capsules, Madhurex Churna and Livirex DS with herbal ingredients',
+      },
+      {
         src: `${P}/madhurex-capsules-box-and-bottle.jpg`,
         alt: 'Madhurex Capsules packaging — part of the Madhurex Combo Pack',
       },
@@ -231,12 +235,8 @@ export const products: Product[] = [
         alt: 'Madhurex Churna jar and benefits — part of the Madhurex Combo Pack',
       },
       {
-        src: `${P}/madhurex-capsules-bottle-and-capsules.jpg`,
-        alt: 'Madhurex Capsules bottle with capsules',
-      },
-      {
-        src: `${P}/madhurex-churna-jar-and-label-details.jpg`,
-        alt: 'Madhurex Churna jar label details',
+        src: `${P}/livirex-ds-syrup-bottle-and-box-front.jpg`,
+        alt: 'Livirex DS Syrup — included in the wellness combo range',
       },
     ],
     stock: 40,

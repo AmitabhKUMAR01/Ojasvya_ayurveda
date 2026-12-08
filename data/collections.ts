@@ -10,8 +10,8 @@ export const collections: CollectionMeta[] = [
     description:
       'Value combo packs like Madhurex Capsules + Powder for comprehensive Ayurvedic wellness support.',
     image: {
-      src: `${P}/madhurex-churna-product-benefits-collage.jpg`,
-      alt: 'Madhurex Combo Pack — capsules and powder',
+      src: `${P}/madhurex-combo-pack.jpg`,
+      alt: 'Madhurex Combo Pack — capsules, powder and Livirex DS',
     },
   },
   {
